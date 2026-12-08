@@ -6,7 +6,7 @@ Just a brief fix for myself that I'm throwing on the internet. For the curious, 
 - [Neozygisk](https://github.com/JingMatrix/NeoZygisk)
 - [Vector](https://github.com/JingMatrix/Vector)
 ### Setup
-1. Compile the code (or download the release if/when I set that up)
+1. Download code from Releases tab.
 2. Install it onto your device
 3. Open vector, go to "Modules," and tap "Thor Discord Stream Fix"
 4. Scroll down to select discord (or whatever other service this may be relevant for)
